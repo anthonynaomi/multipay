@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --mp-orange: #FF713B;
+    --mp-ink: #172638;
+    --mp-cream: #FFF4EF;
+    --mp-cloud: #F3F5F7;
+    --mp-border: #E5E9EF;
+    --mp-slate: #667085;
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
